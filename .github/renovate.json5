@@ -7,7 +7,7 @@
   "baseBranches": ["main"],
   "labels": ["auto-update"],
   "dependencyDashboardAutoclose": true,
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "1 month",
   "enabledManagers": [
     "terraform",
     "github-actions"
